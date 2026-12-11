@@ -2,7 +2,7 @@
 
 1. lab : Propositional Logic Testing
 > ให้เขียนโปรแกรมทดสอบ Logic ในตำราเรียนทุกประเภท
-1. lab 2 : xxxx
+2. lab 2 : xxxx
 > test2
-1. lab 3 : xxxx
+3. lab 3 : xxxx
 > test3
